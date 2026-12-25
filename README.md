@@ -85,7 +85,7 @@ https://api-docs.deepseek.com/zh-cn/api/get-user-balance/
 
 见 SECURITY.md 与 THIRD_PARTY_NOTICES.md。项目与 OpenAI、DeepSeek、阿里云无官方关联。品牌图标仅标识对应的实际接入供应商。
 
-原创代码拟采用 MIT，需项目所有者决定并在首次公开之前明确批准，参考 LICENSE-PROPOSED.md。第三方素材按其上游告知保留来源及许可；不从任何其他同类项目复制实现。
+原始代码采用 MIT 开源许可（见 LICENSE）。第三方图标和动画保留各自上游许可与商标归属，详见 THIRD_PARTY_NOTICES.md。
 
 本项目当前没有遥测、没有自动充值、没有自动修改 AI 客户端，也不会将本地聊天上传给第三方模型。界面中数值不作为财务结算依据；具体账单以服务商为准。
 

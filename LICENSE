@@ -1,12 +1,6 @@
-# Proposed license for the original QuotaWhale code (owner approval needed)
-
-MIT is suggested because it is short, permissive, and makes it simple for others to contribute. Do not treat this draft as a license grant until the owner approves publishing it. Third-party files retain their own licenses and brand-use restrictions in THIRD_PARTY_NOTICES.md.
-
-Once approved, place the following text in LICENSE and replace the placeholder with the owner's chosen attribution:
-
 MIT License
 
-Copyright (c) 2026 [owner's chosen name]
+Copyright (c) 2026 Thunder608
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
