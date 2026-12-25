@@ -1,0 +1,36 @@
+﻿{
+    "files":  [
+                  {
+                      "name":  "DeepSeekBadge-v1.2.0.dll",
+                      "bytes":  28160,
+                      "sha256":  "00AB03986079B1E82915F9ACA853DD9BBDE55AAD04543C1059CA4D23B757BAE5"
+                  },
+                  {
+                      "name":  "NativePanel-v1.2.0.exe",
+                      "bytes":  72192,
+                      "sha256":  "8602834BBDA1FA71AFA24D3763E3D286E5D0209A69A63E49E542F074B632241E"
+                  },
+                  {
+                      "name":  "QuotaWhale-Lifecycle.exe",
+                      "bytes":  8192,
+                      "sha256":  "CB5D9EA179412277F5FEDD8D2FF3C9468BB7A1E554AC77B780E8413E1FD767EF"
+                  },
+                  {
+                      "name":  "DeepSeek-running-whale-official.png",
+                      "bytes":  21631,
+                      "sha256":  "0FD990D118113D19AF7AF4480F2B55D610B103451A08BE6F7BF5A146823F8BD3"
+                  },
+                  {
+                      "name":  "sync-billing.js",
+                      "bytes":  6396,
+                      "sha256":  "FDF64F15FBB7F5E05D34857450F2772CCE4A8C32275EFF5BC1A360341E18E80B"
+                  },
+                  {
+                      "name":  "Manage.ps1",
+                      "bytes":  9744,
+                      "sha256":  "16A808711237301EDA25A304A4423BB4255D8A86CDD621CBD57798E50309CB7C"
+                  }
+              ],
+    "version":  "1.2.0-rc.1",
+    "product":  "QuotaWhale"
+}

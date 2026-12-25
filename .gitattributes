@@ -1,0 +1,2 @@
+# Preserve the release runtime bytes for payload-manifest SHA-256 verification.
+runtime/** -text
